@@ -1,488 +1,134 @@
 <!doctype html>
-<html class="dark" lang="en">
+<html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Vamsi Krishna — cybersecurity portfolio focused on security operations, SIEM, threat detection, Windows security and hands-on defensive security labs.">
-<meta name="theme-color" content="#0d0d0d">
-<title>Vamsi Krishna | Security Operations &amp; Cybersecurity</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230d0d0d'/%3E%3Cpath d='M16 17h14v5H21v20h9v5H16zm18 8 14 7-14 7v-5l7-2-7-2z' fill='%234be277'/%3E%3C/svg%3E">
-<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries">
-</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-<script>tailwind.config={darkMode:'class',theme:{extend:{colors:{background:'#0e150e',primary:'#4be277','primary-container':'#22c55e',surface:'#0e150e','surface-container-low':'#161d16','surface-container':'#1a221a','surface-container-lowest':'#091009','on-surface':'#dce5d9','on-surface-variant':'#bccbb9',outline:'#869585','outline-variant':'#3d4a3d','on-primary':'#003915'},fontFamily:{mono:['Geist Mono','monospace']},maxWidth:{container:'1200px'}}}}</script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vamsi Krishna — Detection Engineering &amp; Endpoint Security</title>
+<meta name="description" content="Veeramallu Vamsi Krishna’s security engineering portfolio. Explore ARGUS, Ghost Access, Windows investigations and cloud security credentials.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath fill='%23203fff' d='M0 6h8l6 17 7-17h8L17 35h-7zM37 6h-6l-9 16 8 13h9L30 22z'/%3E%3C/svg%3E">
 <style>
-html{scroll-behavior:smooth}body{background:#0d0d0d;color:#bccbb9;font-family:'Geist Mono',monospace;overflow-x:hidden}::selection{background:#4be277;color:#003915}.grid-bg{background-image:linear-gradient(rgba(74,225,118,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(74,225,118,.045) 1px,transparent 1px);background-size:32px 32px}.terminal-glow{box-shadow:0 0 0 1px rgba(75,226,119,.05),0 18px 70px rgba(0,0,0,.34)}.cursor:after{content:'_';color:#4be277;animation:blink 1s step-end infinite}@keyframes blink{50%{opacity:0}}.reveal{animation:none}@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}.flow-node:not(:last-child):after{content:'↓';display:block;color:#4be277;text-align:center;padding:.38rem 0;font-size:1.1rem}.evidence{background:linear-gradient(135deg,rgba(75,226,119,.08),rgba(22,29,22,.95) 42%);min-height:180px}.skip{transform:translateY(-120%)}.skip:focus{transform:translateY(0)}
-</style>
-</head>
-<body class="antialiased">
-<a href="#main" class="skip fixed left-4 top-4 z-[100] bg-primary px-3 py-2 text-sm font-semibold text-on-primary transition-transform">Skip to content</a>
-<nav class="fixed inset-x-0 top-0 z-50 border-b border-outline-variant bg-[#0d0d0d]/90 backdrop-blur-md">
-<div class="mx-auto flex max-w-container items-center justify-between px-4 py-3 md:px-8">
-<a href="#home" class="font-semibold text-primary" aria-label="Vamsi Krishna home">/root/vamsi_krishna</a>
-<button id="menu" class="border border-outline-variant px-2 py-1 text-primary md:hidden" aria-expanded="false" aria-controls="links">MENU<span class="sr-only"> navigation</span>
-</button>
-<div id="links" class="absolute left-0 right-0 top-full hidden border-b border-outline-variant bg-[#0d0d0d] px-4 py-4 md:static md:flex md:gap-6 md:border-0 md:bg-transparent md:p-0">
-<a class="block py-2 text-xs hover:text-primary md:py-0" href="#whoami">WHOAMI</a>
-<a class="block py-2 text-xs hover:text-primary md:py-0" href="#experience">EXPERIENCE</a>
-<a class="block py-2 text-xs hover:text-primary md:py-0" href="#projects">PROJECTS</a>
-<a class="block py-2 text-xs hover:text-primary md:py-0" href="#achievements">ACHIEVEMENTS</a>
-<a class="block py-2 text-xs hover:text-primary md:py-0" href="#toolkit">TOOLKIT</a>
-<a class="block py-2 text-xs hover:text-primary md:py-0" href="#contact">CONTACT</a>
-</div>
-</div>
-</nav>
-<main id="main">
-<section id="home" class="grid-bg flex min-h-screen items-center border-b border-outline-variant px-4 pt-20 md:px-8">
-<div class="mx-auto grid w-full max-w-container gap-10 py-16 lg:grid-cols-[1.25fr_.75fr] lg:items-center">
-<div class="reveal">
-<p class="mb-4 text-xs font-medium tracking-[.2em] text-primary">[ SECURITY_OPERATIONS / ENTRY_LEVEL ]</p>
-<h1 class="text-4xl font-bold leading-[.95] tracking-[-.065em] text-on-surface sm:text-6xl md:text-7xl">VEERAMALLU<br>
-<span class="text-primary">VAMSI KRISHNA</span>
-</h1>
-<p class="cursor mt-6 max-w-2xl text-base leading-7 text-on-surface-variant">Final-year CSE student pursuing cybersecurity through hands-on labs, TryHackMe training, and personal projects.</p>
-<div class="mt-8 flex flex-wrap gap-3">
-<a href="#projects" class="border border-primary bg-primary px-5 py-3 text-xs font-semibold text-on-primary hover:bg-transparent hover:text-primary">VIEW PROJECTS</a>
-<a href="https://github.com/VamsiKrishna1711" target="_blank" rel="noopener noreferrer" class="border border-primary px-5 py-3 text-xs font-semibold text-primary hover:bg-primary hover:text-on-primary">GITHUB ↗</a>
-</div>
-<dl class="mt-10 grid max-w-xl grid-cols-2 gap-px border border-outline-variant bg-outline-variant text-xs sm:grid-cols-4">
-<div class="bg-[#0d0d0d] p-3">
-<dt class="text-[10px]">LOCATION</dt>
-<dd class="mt-1 text-on-surface">Hyderabad, India</dd>
-</div>
-<div class="bg-[#0d0d0d] p-3">
-<dt class="text-[10px]">FOCUS</dt>
-<dd class="mt-1 text-on-surface">SOC / Security Ops</dd>
-</div>
-<div class="bg-[#0d0d0d] p-3">
-<dt class="text-[10px]">TRAINING</dt>
-<dd class="mt-1 text-on-surface">Defensive Security/dd>
-</div>
-<div class="bg-[#0d0d0d] p-3">
-<dt class="text-[10px]">STATUS</dt>
-<dd class="mt-1 text-primary">Open to roles</dd>
-</div>
-</dl>
-</div>
-<aside class="terminal-glow border border-outline-variant bg-[#141414] p-5 text-sm reveal" style="animation-delay:.12s">
-<div class="mb-5 flex gap-1.5 border-b border-outline-variant pb-3">
-<i class="h-2.5 w-2.5 rounded-full bg-red-400">
-</i>
-<i class="h-2.5 w-2.5 rounded-full bg-yellow-300">
-</i>
-<i class="h-2.5 w-2.5 rounded-full bg-primary">
-</i>
-</div>
-<p>
-<span class="text-primary">vamsi@portfolio:~$</span> cat profile.txt</p>
-<div class="mt-4 space-y-2 border-l border-primary/50 pl-4 text-on-surface-variant">
-<p>
-<span class="text-primary">role:</span> final-year CSE student</p>
-<p>
-<span class="text-primary">direction:</span> cybersecurity / SOC</p>
-<p>
-<span class="text-primary">labs:</span> SIEM, Sysmon, Active Directory</p>
-<p>
-<span class="text-primary">learning:</span> defensive security workflows</p>
-</div>
-<p class="cursor mt-5 text-primary">vamsi@portfolio:~$</p>
-</aside>
-</div>
-</section>
-<section id="whoami" class="mx-auto max-w-container px-4 py-20 md:px-8">
-<div class="mb-8 flex items-center gap-3">
-<span class="text-primary">01</span>
-<h2 class="text-xl font-semibold text-on-surface">WHOAMI</h2>
-<span class="h-px flex-1 bg-outline-variant">
-</span>
-</div>
-<div class="grid gap-8 lg:grid-cols-[.8fr_1.2fr]">
-<p class="text-xs leading-6 text-primary">$ whoami<br>
-<span class="text-on-surface-variant">final-year computer science student building practical foundations in defensive security.</span>
-</p>
-<p class="max-w-3xl text-lg leading-8 text-on-surface-variant">I’m Vamsi Krishna, a final-year Computer Science student in Hyderabad actively pursuing cybersecurity. I’m focused on SOC and security operations, using personal labs and projects to develop practical skills with Splunk, Sysmon, Kali Linux, and Windows / Active Directory fundamentals.</p>
-</div>
-</section>
-<section id="projects" class="border-y border-outline-variant bg-surface-container-low py-20">
-<div class="mx-auto max-w-container px-4 md:px-8">
-<div class="mb-8 flex items-center gap-3">
-<span class="text-primary">02</span>
-<h2 class="text-xl font-semibold text-on-surface">PROJECTS <span class="text-on-surface-variant">/ CASE STUDIES</span>
-</h2>
-<span class="h-px flex-1 bg-outline-variant">
-</span>
-</div>
-<p class="mb-10 max-w-3xl text-on-surface-variant">Personal projects and controlled simulations — presented with the evidence and scope available.</p>
-<article class="terminal-glow mb-8 border border-primary/70 bg-[#111611] p-5 md:p-8" aria-labelledby="siem">
-<div class="mb-6 flex flex-wrap items-start justify-between gap-4 border-b border-outline-variant pb-5">
-<div>
-<p class="text-xs text-primary">PROJECT_01 / PERSONAL_HOME_LAB</p>
-<h3 id="siem" class="mt-2 text-3xl font-semibold tracking-tight text-on-surface">SIEM HOME LAB</h3>
-</div>
-<a href="https://github.com/VamsiKrishna1711/siem-home-lab" target="_blank" rel="noopener noreferrer" class="border border-primary px-4 py-2 text-xs font-semibold text-primary hover:bg-primary hover:text-on-primary">VIEW ON GITHUB ↗</a>
-</div>
-<p class="max-w-4xl text-lg leading-8 text-on-surface-variant">Built a SOC-style home lab simulating threat detection workflows using Splunk and Sysmon on a local virtual network.</p>
-<div class="mt-7 grid gap-6 lg:grid-cols-[1.1fr_.9fr]">
-<div class="space-y-6">
-<div>
-<h4 class="mb-3 text-xs font-semibold text-primary">WHAT I BUILT / INVESTIGATED</h4>
-<ul class="space-y-2 text-sm leading-6 text-on-surface-variant">
-<li>• Configured Active Directory with domain users and monitored authentication events via Windows Event Logs.</li>
-<li>• Created Splunk dashboards and alerts for failed logins, process creation, and reconnaissance activity.</li>
-<li>• Simulated basic attacker behavior with Kali Linux and Nmap.</li>
-<li>• Mapped findings to the MITRE ATT&amp;CK framework.</li>
-</ul>
-</div>
-<div>
-<h4 class="mb-3 text-xs font-semibold text-primary">TECHNOLOGIES</h4>
-<p class="text-sm text-on-surface-variant">Splunk · Sysmon · Active Directory · Kali Linux · VirtualBox</p>
-</div>
-<details class="border border-outline-variant bg-surface-container-lowest p-4">
-<summary class="cursor-pointer text-sm font-semibold text-on-surface">Open case study notes</summary>
-<div class="mt-4 grid gap-4 text-sm leading-6 text-on-surface-variant sm:grid-cols-2">
-<p>
-<b class="text-primary">OBJECTIVE</b>
-<br>Simulate threat detection workflows in a SOC-style home lab.</p>
-<p>
-<b class="text-primary">ENVIRONMENT</b>
-<br>Local virtual network using Windows Server, Active Directory, Kali Linux, and VirtualBox.</p>
-<p>
-<b class="text-primary">LOG SOURCES</b>
-<br>Windows Event Logs and Sysmon.</p>
-<p>
-<b class="text-primary">DETECTION</b>
-<br>Failed logins, process creation, and reconnaissance activity in Splunk.</p>
-<p>
-<b class="text-primary">INVESTIGATION</b>
-<br>Investigated process creation, failed and successful logons, security events, and Nmap reconnaissance activity in Splunk.</p>
-<p>
-<b class="text-primary">MITRE ATT&amp;CK</b>
-<br>T1046 (Network Service Scanning), T1078 (Valid Accounts), and T1110 (Brute Force).</p>
-<p>
-<b class="text-primary">LESSONS LEARNED</b>
-<br>Built practical experience collecting, investigating, and visualizing Windows security telemetry.</p>
-</div>
-</details>
-</div>
-<div>
-<h4 class="mb-3 text-xs font-semibold text-primary">LAB FLOW</h4>
-<div class="border border-outline-variant bg-surface-container-lowest p-4 text-center text-xs">
-<div class="flow-node border border-outline-variant p-3 text-on-surface">KALI LINUX</div>
-<div class="flow-node border border-outline-variant p-3 text-on-surface">NMAP / BASIC ATTACKER ACTIVITY</div>
-<div class="flow-node border border-outline-variant p-3 text-on-surface">WINDOWS SERVER + ACTIVE DIRECTORY</div>
-<div class="flow-node border border-outline-variant p-3 text-on-surface">WINDOWS EVENT LOGS + SYSMON</div>
-<div class="flow-node border border-outline-variant p-3 text-on-surface">SPLUNK</div>
-<div class="flow-node border border-outline-variant p-3 text-on-surface">DASHBOARDS / ALERTS</div>
-<div class="flow-node border border-outline-variant p-3 text-on-surface">DETECTION / INVESTIGATION</div>
-<div class="flow-node border border-primary p-3 text-primary">MITRE ATT&amp;CK</div>
-</div>
-<figure class="mt-4 overflow-hidden border border-primary/50">
-<img class="h-auto w-full" src="assets/siem-dashboard.png" width="1024" height="768" alt="Real Splunk SOC monitoring dashboard screenshot showing process creation events from the SIEM Home Lab">
-<figcaption class="border-t border-outline-variant bg-surface-container-lowest p-3 text-xs text-on-surface-variant">VISUAL EVIDENCE / Splunk SOC monitoring dashboard — process creation events</figcaption>
-</figure>
-</div>
-</div>
-</article>
-<article class="terminal-glow border border-outline-variant bg-[#111611] p-5 md:p-8" aria-labelledby="phish">
-<div class="mb-6 flex flex-wrap items-start justify-between gap-4 border-b border-outline-variant pb-5">
-<div>
-<p class="text-xs text-primary">PROJECT_02 / CONTROLLED_SIMULATION</p>
-<h3 id="phish" class="mt-2 text-3xl font-semibold tracking-tight text-on-surface">PHISHING SIMULATOR</h3>
-</div>
-<a href="https://github.com/VamsiKrishna1711/Phishing-simulator" target="_blank" rel="noopener noreferrer" class="border border-primary px-4 py-2 text-xs font-semibold text-primary hover:bg-primary hover:text-on-primary">VIEW ON GITHUB ↗</a>
-</div>
-<p class="max-w-4xl text-lg leading-8 text-on-surface-variant">Built a phishing simulation tool with fake login pages, click-tracking, and a simple campaign dashboard.</p>
-<div class="mt-7 grid gap-6 lg:grid-cols-[1.1fr_.9fr]">
-<div class="space-y-6">
-<div>
-<h4 class="mb-3 text-xs font-semibold text-primary">WHAT I BUILT / IMPLEMENTED</h4>
-<ul class="space-y-2 text-sm leading-6 text-on-surface-variant">
-<li>• Implemented user authentication, session management, audit logging, and basic input validation.</li>
-<li>• Designed an admin panel for viewing campaign results.</li>
-<li>• Added basic risk scoring.</li>
-</ul>
-</div>
-<div>
-<h4 class="mb-3 text-xs font-semibold text-primary">TECHNOLOGIES</h4>
-<p class="text-sm text-on-surface-variant">Python (Flask) · JavaScript · SQLite · SMTP · HTML/CSS</p>
-</div>
-<details class="border border-outline-variant bg-surface-container-lowest p-4">
-<summary class="cursor-pointer text-sm font-semibold text-on-surface">Open case study notes</summary>
-<div class="mt-4 grid gap-4 text-sm leading-6 text-on-surface-variant sm:grid-cols-2">
-<p>
-<b class="text-primary">OBJECTIVE</b>
-<br>Build a controlled phishing simulation tool.</p>
-<p>
-<b class="text-primary">ARCHITECTURE</b>
-<br>Python and Flask platform with JavaScript, SQLite, and HTML/CSS.</p>
-<p>
-<b class="text-primary">SIMULATION FLOW</b>
-<br>Fake login pages, user interaction, click-tracking, campaign dashboard, and basic risk scoring.</p>
-<p>
-<b class="text-primary">TECHNOLOGY</b>
-<br>Python (Flask), JavaScript, SQLite, SMTP, and HTML/CSS.</p>
-<p>
-<b class="text-primary">TRACKING</b>
-<br>Click-tracking.</p>
-<p>
-<b class="text-primary">AUDIT LOGGING</b>
-<br>Implemented audit logging.</p>
-<p>
-<b class="text-primary">LESSONS LEARNED</b>
-<br>Implemented authentication, session management, audit logging, activity tracking, and basic risk scoring.</p>
-</div>
-</details>
-</div>
-<div>
-<h4 class="mb-3 text-xs font-semibold text-primary">SIMULATION FLOW</h4>
-<div class="border border-outline-variant bg-surface-container-lowest p-4 text-center text-xs">
-<div class="flow-node border border-outline-variant p-3 text-on-surface">SIMULATION</div>
-<div class="flow-node border border-outline-variant p-3 text-on-surface">FAKE LOGIN PAGE</div>
-<div class="flow-node border border-outline-variant p-3 text-on-surface">USER INTERACTION</div>
-<div class="flow-node border border-outline-variant p-3 text-on-surface">CLICK TRACKING</div>
-<div class="flow-node border border-outline-variant p-3 text-on-surface">CAMPAIGN DASHBOARD</div>
-<div class="flow-node border border-outline-variant p-3 text-on-surface">RISK SCORING</div>
-<div class="flow-node border border-primary p-3 text-primary">AUDIT LOGS</div>
-</div>
-<figure class="mt-4 overflow-hidden border border-primary/50">
-<img class="h-auto w-full" src="assets/phishing-simulator.png" width="1847" height="887" alt="Real screenshot of the Phishing Simulator security awareness training platform">
-<figcaption class="border-t border-outline-variant bg-surface-container-lowest p-3 text-xs text-on-surface-variant">VISUAL EVIDENCE / Phishing Simulator interface</figcaption>
-</figure>
-</div>
-</div>
-</article>
-</div>
-
-<section id="achievements" class="mx-auto max-w-container px-4 py-20 md:px-8">
-<div class="mb-8 flex items-center gap-3">
-<span class="text-primary">03</span>
-<h2 class="text-xl font-semibold text-on-surface">CERTIFICATIONS / ACHIEVEMENTS</h2>
-<span class="h-px flex-1 bg-outline-variant">
-</span>
-</div>
-
-<div class="mb-10">
-<p class="mb-5 text-xs tracking-[.18em] text-primary">CERTIFICATIONS</p>
-
-<div class="grid gap-5 md:grid-cols-2">
-
-<a href="https://tryhackme.com/certificate/THM-U11BGYJ1K5"
-target="_blank"
-rel="noopener noreferrer"
-class="terminal-glow block border border-primary bg-surface-container-low p-6 hover:-translate-y-1 hover:bg-surface-container">
-
-<p class="text-xs tracking-[.18em] text-primary">TRYHACKME / SECURITY OPERATIONS</p>
-
-<h3 class="mt-4 text-2xl font-semibold text-on-surface">
-SOC LEVEL 1
-</h3>
-
-<p class="mt-3 text-sm text-on-surface-variant">
-Learning Path · 65 hours 29 minutes · September 2026
-</p>
-
-<p class="mt-6 text-sm leading-6 text-on-surface-variant">
-Completed hands-on training across SOC workflows, alert investigation,
-phishing, network traffic, memory forensics, log analysis, and incident response.
-</p>
-
-<div class="mt-6 inline-block border border-primary px-4 py-2 text-xs font-semibold text-primary">
-VERIFY CERTIFICATE ↗
-</div>
-
-</a>
-
-
-<a href="https://www.coursera.org/account/accomplishments/professional-cert/certificate/M94JGEGG3RGP"
-target="_blank"
-rel="noopener noreferrer"
-class="block border border-outline-variant bg-surface-container-low p-6 hover:-translate-y-1 hover:bg-surface-container">
-
-<p class="text-xs tracking-[.18em] text-primary">
-COURSERA / GOOGLE
-</p>
-
-<h3 class="mt-4 text-xl font-semibold text-on-surface">
-GOOGLE CYBERSECURITY PROFESSIONAL CERTIFICATE
-</h3>
-
-<p class="mt-3 text-sm text-on-surface-variant">
-Professional Certificate
-</p>
-
-<p class="mt-6 text-sm leading-6 text-on-surface-variant">
-Hands-on foundations across Linux, SQL, Python, risk management,
-threat analysis, and core security operations concepts.
-</p>
-
-<div class="mt-6 inline-block border border-outline-variant px-4 py-2 text-xs font-semibold text-on-surface">
-VERIFY CREDENTIAL ↗
-</div>
-
-</a>
-
-
-<a href="https://www.freecodecamp.org/certification/fcc-2c9f142f-d5fe-4c18-9bf7-50107bd815b5/javascript-algorithms-and-data-structures-v8"
-target="_blank"
-rel="noopener noreferrer"
-class="block border border-outline-variant bg-surface-container-low p-6 hover:-translate-y-1 hover:bg-surface-container">
-
-<p class="text-xs tracking-[.18em] text-primary">
-FREECODECAMP / DEVELOPMENT
-</p>
-
-<h3 class="mt-4 text-xl font-semibold text-on-surface">
-JAVASCRIPT ALGORITHMS &amp; DATA STRUCTURES
-</h3>
-
-<p class="mt-3 text-sm text-on-surface-variant">
-Certification · v8
-</p>
-
-<p class="mt-6 text-sm leading-6 text-on-surface-variant">
-Additional development credential covering JavaScript algorithms
-and data structures.
-</p>
-
-<div class="mt-6 inline-block border border-outline-variant px-4 py-2 text-xs font-semibold text-on-surface">
-VERIFY CREDENTIAL ↗
-</div>
-
-</a>
-
-</div>
-</div>
-
-
-<div>
-<p class="mb-5 text-xs tracking-[.18em] text-primary">
-ACHIEVEMENTS / PARTICIPATION
-</p>
-
-<div class="grid gap-5 md:grid-cols-2">
-
-<a href="certificates/Adobe%20hackathon.pdf"
-target="_blank"
-rel="noopener noreferrer"
-class="block border border-outline-variant bg-surface-container-low p-6 hover:-translate-y-1 hover:bg-surface-container">
-
-<p class="text-xs tracking-[.18em] text-primary">
-ADOBE / HACKATHON
-</p>
-
-<h3 class="mt-4 text-xl font-semibold text-on-surface">
-ADOBE UNIVERSITY HACKATHON
-</h3>
-
-<p class="mt-3 text-sm text-on-surface-variant">
-Participant · August 2026
-</p>
-
-<p class="mt-6 text-sm leading-6 text-on-surface-variant">
-Participated in the Adobe University Hackathon organized by Adobe.
-</p>
-
-<div class="mt-6 inline-block border border-outline-variant px-4 py-2 text-xs font-semibold text-on-surface">
-VIEW CERTIFICATE ↗
-</div>
-
-</a>
-
-</div>
-</div>
-
-</section>
-<section id="experience" class="border-y border-outline-variant bg-surface-container-low py-20">
-<div class="mx-auto max-w-container px-4 md:px-8">
-<div class="mb-8 flex items-center gap-3">
-<span class="text-primary">04</span>
-<h2 class="text-xl font-semibold text-on-surface">EXPERIENCE</h2>
-<span class="h-px flex-1 bg-outline-variant">
-</span>
-</div>
-<article class="border-l-2 border-primary bg-[#111611] p-5 md:p-7">
-<div class="flex flex-wrap justify-between gap-3">
-<div>
-<p class="text-xs text-primary">ZARAVYA TECHNOLOGIES</p>
-<h3 class="mt-2 text-xl font-semibold text-on-surface">Software Engineer Intern</h3>
-</div>
-<p class="text-sm text-on-surface-variant">May 2026 – Present</p>
-</div>
-<ul class="mt-6 max-w-4xl space-y-2 text-sm leading-6 text-on-surface-variant">
-<li>• Testing web application functionality across loyalty and HR platforms using Postman and Chrome DevTools.</li>
-<li>• Analyzing API responses and identifying edge cases, inconsistent behavior, and input handling issues.</li>
-<li>• Exploring security-relevant flows such as OTP handling and session behavior as part of personal learning.</li>
-<li>• Documenting issues with reproduction steps, severity notes, and suggested fixes.</li>
-<li>• Performing cross-browser and UI responsiveness testing on live applications.</li>
-</ul>
-</article>
-<div class="mt-8 border border-outline-variant p-5">
-<p class="text-xs text-primary">EDUCATION</p>
-<div class="mt-3 flex flex-col justify-between gap-2 md:flex-row">
-<div>
-<h3 class="text-lg font-semibold text-on-surface">DRK Institute of Science &amp; Technology</h3>
-<p class="mt-1 text-sm text-on-surface-variant">B.Tech, Computer Science &amp; Engineering · 4th Year · Hyderabad</p>
-</div>
-<p class="text-sm text-primary">CGPA: 7.5</p>
-</div>
-</div>
-</div>
-</section>
-<section id="toolkit" class="mx-auto max-w-container px-4 py-20 md:px-8">
-<div class="mb-8 flex items-center gap-3">
-<span class="text-primary">05</span>
-<h2 class="text-xl font-semibold text-on-surface">SECURITY TOOLKIT</h2>
-<span class="h-px flex-1 bg-outline-variant">
-</span>
-</div>
-<div class="grid gap-5 md:grid-cols-3">
-<div class="border border-outline-variant p-5">
-<h3 class="text-sm font-semibold text-primary">CYBERSECURITY</h3>
-<p class="mt-4 text-sm leading-7 text-on-surface-variant">Splunk · Sysmon · Active Directory Basics · MITRE ATT&amp;CK · Threat Detection · Log Analysis · SOC Workflows · Phishing Simulation</p>
-</div>
-<div class="border border-outline-variant p-5">
-<h3 class="text-sm font-semibold text-primary">TOOLS &amp; OS</h3>
-<p class="mt-4 text-sm leading-7 text-on-surface-variant">Kali Linux · Windows Server · Linux CLI · Postman · Chrome DevTools · VirtualBox · Git &amp; GitHub · Wireshark <span class="text-primary">(learning)</span>
-</p>
-</div>
-<div class="border border-outline-variant p-5">
-<h3 class="text-sm font-semibold text-primary">DEVELOPMENT</h3>
-<p class="mt-4 text-sm leading-7 text-on-surface-variant">Python · Flask · JavaScript · HTML5 · CSS3 · SQL · SQLite</p>
-</div>
-</div>
-</section>
-<section id="contact" class="border-t border-outline-variant bg-surface-container-lowest">
-<div class="mx-auto max-w-container px-4 py-20 md:px-8">
-<div class="mb-8 flex items-center gap-3">
-<span class="text-primary">06</span>
-<h2 class="text-xl font-semibold text-on-surface">CONTACT</h2>
-<span class="h-px flex-1 bg-outline-variant">
-</span>
-</div>
-<div class="grid gap-8 md:grid-cols-2">
-<div>
-<p class="text-xs text-primary">SECURE CHANNEL / LET'S CONNECT</p>
-<a class="mt-4 block break-all text-xl font-semibold text-on-surface hover:text-primary sm:text-2xl" href="mailto:veeramalluvamsi12345@gmail.com">veeramalluvamsi12345@gmail.com</a>
-<p class="mt-3 text-sm text-on-surface-variant">Hyderabad, Telangana, India</p>
-</div>
-<div class="flex flex-wrap content-start gap-3">
-<a href="https://linkedin.com/in/veeramalluvamsi" target="_blank" rel="noopener noreferrer" class="border border-outline-variant px-4 py-3 text-xs text-on-surface hover:border-primary hover:text-primary">LINKEDIN ↗</a>
-<a href="https://github.com/VamsiKrishna1711" target="_blank" rel="noopener noreferrer" class="border border-outline-variant px-4 py-3 text-xs text-on-surface hover:border-primary hover:text-primary">GITHUB ↗</a>
-<a href="https://tryhackme.com/p/VAMS1" target="_blank" rel="noopener noreferrer" class="border border-outline-variant px-4 py-3 text-xs text-on-surface hover:border-primary hover:text-primary">TRYHACKME ↗</a>
-<a href="./resume/Vamsi_Krishna_Resume.pdf"
-   target="_blank"
-   rel="noopener noreferrer"
-   class="border border-primary px-4 py-3 text-xs text-primary hover:bg-primary hover:text-on-primary">
-   RESUME ↗
-</a></div>
-</div>
-</div>
-</section>
+*{box-sizing:border-box}html{scroll-behavior:smooth;--blue:#2346f6;--ink:#0c1019;--line:#d6dbe3;--muted:#475160}body{margin:0;background:#f8f9fb;color:var(--ink);font:16px Arial,Helvetica,sans-serif}a,button{color:inherit;text-decoration:none;cursor:pointer}button{background:none;border:0;font:inherit;padding:0}button:hover,a:hover,summary:hover{color:var(--blue)}:focus-visible{outline:3px solid #628aff;outline-offset:5px}main,header,footer{width:min(88%,1370px);margin:auto}header,nav,.row,.cta,.social,.control,.btn,.tag,.head{display:flex;align-items:center}header,.row,.head{justify-content:space-between}header{height:88px;border-bottom:1px solid var(--line);position:relative;z-index:3}.logo svg{display:block;width:60px;fill:var(--blue)}nav{gap:clamp(20px,3vw,52px);font-size:15px}nav a:first-child{color:var(--blue)}.btn{gap:10px;border:1px solid #bfc5cf;border-radius:8px;padding:0 20px;height:46px;font-size:15px;font-weight:600;justify-content:center}.btn:hover{border-color:var(--blue)}svg{width:20px;height:auto;flex:none}.hero{position:relative;display:flex;align-items:center;min-height:clamp(590px,46vw,745px);padding:5vw 0}.intro{width:50%;position:relative;z-index:1;pointer-events:none}.intro a{pointer-events:auto}.tag,.mono,.control{font:13px 'Courier New',monospace;letter-spacing:.065em}.tag{gap:11px;text-transform:uppercase}.tag:before{content:'';height:8px;width:8px;background:#18ad71;box-shadow:0 0 0 4px #1cb97519;border-radius:50%}h1,h2,h3,p{margin:0}h1{font-size:clamp(86px,9.2vw,148px);line-height:.89;letter-spacing:-.068em;margin:30px 0 26px -.055em}h1 span,h2 span{color:var(--blue)}p{line-height:1.55;color:var(--muted)}.intro p{max-width:480px;font-size:clamp(18px,1.45vw,23px);letter-spacing:-.025em;line-height:1.48}.cta{gap:25px;margin-top:30px}.primary{background:var(--blue);color:white;border:0;padding:0 25px;height:50px}.primary:hover{background:#1531c5;color:white}.social{gap:20px}.social a{display:flex;align-items:center}.social svg{width:23px}.social{border-left:1px solid #ccd1d9;padding-left:24px}
+.art{position:absolute;right:-2%;width:57%;top:4%;height:92%;background:radial-gradient(circle,#c3cbe1 .8px,transparent 1px) center/21px 21px;isolation:isolate}.art:before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse,transparent 37%,#f8f9fb 76%);z-index:-1}.art:after{content:'';position:absolute;left:24%;right:24%;height:7%;bottom:9%;background:radial-gradient(ellipse,#1735ac27,transparent 70%);filter:blur(5px);z-index:-1}canvas{width:100%;height:96%;touch-action:pan-y;cursor:grab}canvas:active{cursor:grabbing}.control{position:absolute;bottom:1%;left:50%;transform:translateX(-50%);gap:10px;color:#4f596d;white-space:nowrap;letter-spacing:.02em}.control button{display:grid;place-items:center;width:33px;height:33px;border:1px solid #ccd3df;border-radius:50%;margin-left:6px}.control svg{width:17px}.cross{position:absolute;inset:10% 6% 13% 9%;pointer-events:none;color:#a0adc6;font:19px monospace}.cross i{position:absolute;font-style:normal}.cross i:nth-child(even){right:0}.cross i:nth-child(n+3){bottom:0}
+section:not(.hero),footer{border-top:1px solid var(--line);padding:54px 0 72px}.head{margin-bottom:32px}h2{font-size:clamp(38px,4vw,64px);letter-spacing:-.054em;font-weight:600}h3{font-size:26px;letter-spacing:-.045em}.links{display:flex;align-items:center;gap:9px;font-weight:500;font-size:15px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.cover{overflow:hidden;aspect-ratio:1.74;border-radius:12px;position:relative}.cover svg{width:100%;transition:transform .5s}.card:hover svg{transform:scale(1.07)}.card{text-align:left;align-self:start}.card .row{margin:21px 0 9px}.plus{font-size:24px;font-weight:400;color:var(--blue)}details{margin-top:32px}summary{cursor:pointer;color:#33405a;padding:17px 0;font-weight:600}details .row,.credential{padding:22px 0;border-top:1px solid var(--line);gap:20px}details p{max-width:620px}.split{display:grid;grid-template-columns:36% 1fr;gap:4%}.split article+article{margin-top:34px}.split p{margin-top:10px}.mono{color:var(--blue);margin-bottom:11px;line-height:1.5}.credential{display:flex;align-items:center;justify-content:space-between}.credential:first-child{padding-top:0;border:none}.credential span{font-size:19px;letter-spacing:-.025em;font-weight:600}.credential small{display:block;font-size:15px;color:var(--muted);margin-top:6px;font-weight:400}.credential b{font-size:14px;color:var(--blue);min-width:54px}footer .row{margin-top:32px;flex-wrap:wrap;gap:20px}footer .row>a{color:var(--blue);font-size:clamp(17px,2vw,30px);letter-spacing:-.035em}footer .social{padding:0;border:none}dialog{color:inherit;width:min(520px,91%);border:0;border-radius:16px;padding:30px}dialog::backdrop{background:#09142e88;backdrop-filter:blur(5px)}dialog p{margin:20px 0}dialog .btn{width:max-content}dialog button{font-size:30px}body:has(dialog[open]){overflow:hidden}#menu{display:none}
+@media(max-width:950px){.intro p{max-width:350px}.hero{min-height:540px}.art{right:-4%}h1{font-size:9.7vw}.grid{gap:14px}.card h3{font-size:22px}nav{gap:17px}.cta,.social{gap:15px}.social{padding-left:15px}.split{grid-template-columns:36% 60%}}
+@media(max-width:750px){main,header,footer{width:89%}header{height:70px}.logo svg{width:48px}nav{display:none}#menu{display:block;margin-left:18px;font-size:24px}header .btn{margin-left:auto;height:39px;padding:0 14px}nav.open{display:grid;position:absolute;top:100%;width:100%;background:#f8f9fb;padding:22px 0;border-bottom:1px solid var(--line);box-shadow:0 18px 16px -20px #536076}.hero{display:block;padding:45px 0 18px}.intro{width:100%}h1{font-size:clamp(74px,20vw,110px);margin:24px 0 20px}.intro p{max-width:460px}.art{position:relative;right:0;width:110%;margin:5px -5% 0;height:min(90vw,450px)}.grid,.split{display:block}.card{display:block;width:100%;margin-bottom:30px}.split h2{margin-bottom:30px}.head{align-items:baseline;flex-wrap:wrap;gap:16px}.head .links{font-size:14px}section:not(.hero),footer{padding:36px 0}.tag{font-size:12px}.primary{padding:0 16px}.social svg{width:21px}.cta{margin-top:22px}details .row{display:block}details p{margin-top:10px}.credential span{font-size:17px}.control{bottom:0}.cross{inset:10% 5% 13%}.card .row{margin-top:14px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style></head>
+<body id="home">
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg"><symbol id="git" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .6a11.7 11.7 0 0 0-3.7 22.8c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.5-1.4-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.9 2.8 1.4 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.4-1.3-5.4-5.8 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.2-3.2 0 0 1-.3 3.3 1.2a11.6 11.6 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.7 1.7.3 2.9.1 3.2.8.8 1.3 1.9 1.3 3.2 0 4.5-2.8 5.5-5.4 5.8.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.7 11.7 0 0 0 12 .6"/></symbol></svg>
+<header><a href="#home" class="logo" aria-label="Vamsi Krishna home"><svg viewBox="0 0 66 36"><path d="M0 2h10l8 21L26 2h10L23 35H12zm39 0h9l-5 13L55 2h11L50 18l8 17H47l-6-14-5 14H26z"/></svg></a>
+<nav><a href="#home">Home</a><a href="#projects">Projects</a><a href="#about">About</a><a href="#credentials">Credentials</a><a href="#contact">Contact</a></nav>
+<a class="btn" href="data:application/pdf;base64,JVBERi0xLjQKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3VyY2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAovQmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEgL1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9udCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9TdWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQSA8PAovUyAvVVJJIC9UeXBlIC9BY3Rpb24gL1VSSSAobWFpbHRvOnZlZXJhbWFsbHV2YW1zaTEyMzQ1QGdtYWlsLmNvbSkKPj4gL0JvcmRlciBbIDAgMCAwIF0gL1JlY3QgWyAxMzUuNjEgNzYwLjM2IDI5NC4xMyA3NzIuMzYgXSAvU3VidHlwZSAvTGluayAvVHlwZSAvQW5ub3QKPj4KZW5kb2JqCjUgMCBvYmoKPDwKL0EgPDwKL1MgL1VSSSAvVHlwZSAvQWN0aW9uIC9VUkkgKGh0dHBzOi8vZ2l0aHViLmNvbS9WYW1zaUtyaXNobmExNzExKQo+PiAvQm9yZGVyIFsgMCAwIDAgXSAvUmVjdCBbIDMxMy41OSA3NjAuMzYgMzQ0LjcxIDc3Mi4zNiBdIC9TdWJ0eXBlIC9MaW5rIC9UeXBlIC9Bbm5vdAo+PgplbmRvYmoKNiAwIG9iago8PAovQSA8PAovUyAvVVJJIC9UeXBlIC9BY3Rpb24gL1VSSSAoaHR0cHM6Ly93d3cubGlua2VkaW4uY29tL2luL3ZlZXJhbWFsbHV2YW1zaS8pCj4+IC9Cb3JkZXIgWyAwIDAgMCBdIC9SZWN0IFsgMzY0LjE3IDc2MC4zNiA0MDEuOTcgNzcyLjM2IF0gL1N1YnR5cGUgL0xpbmsgL1R5cGUgL0Fubm90Cj4+CmVuZG9iago3IDAgb2JqCjw8Ci9BIDw8Ci9TIC9VUkkgL1R5cGUgL0FjdGlvbiAvVVJJIChodHRwczovL3RyeWhhY2ttZS5jb20vcC9WQU1TMSkKPj4gL0JvcmRlciBbIDAgMCAwIF0gL1JlY3QgWyA0MjEuNDMgNzYwLjM2IDQ3Mi41NCA3NzIuMzYgXSAvU3VidHlwZSAvTGluayAvVHlwZSAvQW5ub3QKPj4KZW5kb2JqCjggMCBvYmoKPDwKL0EgPDwKL1MgL1VSSSAvVHlwZSAvQWN0aW9uIC9VUkkgKGh0dHBzOi8vdmFtc2ktcG9ydGZvbGlvLWlua3kudmVyY2VsLmFwcC8pCj4+IC9Cb3JkZXIgWyAwIDAgMCBdIC9SZWN0IFsgNDkyIDc2MC4zNiA1MjguNjggNzcyLjM2IF0gL1N1YnR5cGUgL0xpbmsgL1R5cGUgL0Fubm90Cj4+CmVuZG9iago5IDAgb2JqCjw8Ci9BIDw8Ci9TIC9VUkkgL1R5cGUgL0FjdGlvbiAvVVJJIChodHRwczovL2dpdGh1Yi5jb20vVmFtc2lLcmlzaG5hMTcxMS9BUkdVUykKPj4gL0JvcmRlciBbIDAgMCAwIF0gL1JlY3QgWyA0MCA1MTkuMTIgMTA0Ljc5IDUzMi4zMiBdIC9TdWJ0eXBlIC9MaW5rIC9UeXBlIC9Bbm5vdAo+PgplbmRvYmoKMTAgMCBvYmoKPDwKL0EgPDwKL1MgL1VSSSAvVHlwZSAvQWN0aW9uIC9VUkkgKGh0dHBzOi8vZ2l0aHViLmNvbS9WYW1zaUtyaXNobmExNzExL2dob3N0LWFjY2Vzcy1yZXZpZXcpCj4+IC9Cb3JkZXIgWyAwIDAgMCBdIC9SZWN0IFsgNDAgNDY0LjYgMTEzLjM1OSA0NzcuOCBdIC9TdWJ0eXBlIC9MaW5rIC9UeXBlIC9Bbm5vdAo+PgplbmRvYmoKMTEgMCBvYmoKPDwKL0EgPDwKL1MgL1VSSSAvVHlwZSAvQWN0aW9uIC9VUkkgKGh0dHBzOi8vZ2l0aHViLmNvbS9WYW1zaUtyaXNobmExNzExL1B1cnBsZS1UZWFtLUxhYnMpCj4+IC9Cb3JkZXIgWyAwIDAgMCBdIC9SZWN0IFsgNDAgNDEwLjA4IDEzNC43NTQgNDIzLjI4IF0gL1N1YnR5cGUgL0xpbmsgL1R5cGUgL0Fubm90Cj4+CmVuZG9iagoxMiAwIG9iago8PAovQSA8PAovUyAvVVJJIC9UeXBlIC9BY3Rpb24gL1VSSSAoaHR0cHM6Ly9naXRodWIuY29tL1ZhbXNpS3Jpc2huYTE3MTEvc3lzbW9uLXRyaWFnZSkKPj4gL0JvcmRlciBbIDAgMCAwIF0gL1JlY3QgWyA0MCAzNTUuNTYgMTE4Ljg1OSAzNjguNzYgXSAvU3VidHlwZSAvTGluayAvVHlwZSAvQW5ub3QKPj4KZW5kb2JqCjEzIDAgb2JqCjw8Ci9BIDw8Ci9TIC9VUkkgL1R5cGUgL0FjdGlvbiAvVVJJIChodHRwczovL2dpdGh1Yi5jb20vVmFtc2lLcmlzaG5hMTcxMS9zaWVtLWhvbWUtbGFiKQo+PiAvQm9yZGVyIFsgMCAwIDAgXSAvUmVjdCBbIDQwIDMwMS4wNCAxNjIuODU5IDMxNC4yNCBdIC9TdWJ0eXBlIC9MaW5rIC9UeXBlIC9Bbm5vdAo+PgplbmRvYmoKMTQgMCBvYmoKPDwKL0EgPDwKL1MgL1VSSSAvVHlwZSAvQWN0aW9uIC9VUkkgKGh0dHBzOi8vbGFicy5jeWJlcndhcmZhcmUubGl2ZS9jcmVkZW50aWFsL2FjaGlldmVtZW50LzZiMTY2MTdlYjM5ZjFjNDAxM2E5MmRhMSkKPj4gL0JvcmRlciBbIDAgMCAwIF0gL1JlY3QgWyA0MCAxMjcuMDggMTc3LjcxOCAxMzkuNjggXSAvU3VidHlwZSAvTGluayAvVHlwZSAvQW5ub3QKPj4KZW5kb2JqCjE1IDAgb2JqCjw8Ci9BIDw8Ci9TIC9VUkkgL1R5cGUgL0FjdGlvbiAvVVJJIChodHRwczovL3RyeWhhY2ttZS5jb20vY2VydGlmaWNhdGUvVEhNLVUxMUJHWUoxSzUpCj4+IC9Cb3JkZXIgWyAwIDAgMCBdIC9SZWN0IFsgMTk4LjE1MSAxMjcuMDggMzE0LjI2IDEzOS42OCBdIC9TdWJ0eXBlIC9MaW5rIC9UeXBlIC9Bbm5vdAo+PgplbmRvYmoKMTYgMCBvYmoKPDwKL0EgPDwKL1MgL1VSSSAvVHlwZSAvQWN0aW9uIC9VUkkgKGh0dHBzOi8vd3d3LmNvdXJzZXJhLm9yZy9hY2NvdW50L2FjY29tcGxpc2htZW50cy9wcm9mZXNzaW9uYWwtY2VydC9jZXJ0aWZpY2F0ZS9NOTRKR0VHRzNSR1ApCj4+IC9Cb3JkZXIgWyAwIDAgMCBdIC9SZWN0IFsgMzM0LjY5MyAxMjcuMDggNDM1LjY0IDEzOS42OCBdIC9TdWJ0eXBlIC9MaW5rIC9UeXBlIC9Bbm5vdAo+PgplbmRvYmoKMTcgMCBvYmoKPDwKL0EgPDwKL1MgL1VSSSAvVHlwZSAvQWN0aW9uIC9VUkkgKGh0dHBzOi8vd3d3LnRoZWZvcmFnZS5jb20vY29tcGxldGlvbi1jZXJ0aWZpY2F0ZXMvaWZvYkhBb01qUXM5czZiS1MvZ21mM3lwRVhCajJ3dmZRV0NfaWZvYkhBb01qUXM5czZiS1NfNjk3ZTEzMmYxNjdiODFmNmVlMjUxZDczXzE3Njk4NzY2Nzg5NjZfY29tcGxldGlvbl9jZXJ0aWZpY2F0ZS5wZGYpCj4+IC9Cb3JkZXIgWyAwIDAgMCBdIC9SZWN0IFsgNDAgMTEyLjggMTMyLjc3OCAxMjUuNCBdIC9TdWJ0eXBlIC9MaW5rIC9UeXBlIC9Bbm5vdAo+PgplbmRvYmoKMTggMCBvYmoKPDwKL0EgPDwKL1MgL1VSSSAvVHlwZSAvQWN0aW9uIC9VUkkgKGh0dHBzOi8vd3d3LmZyZWVjb2RlY2FtcC5vcmcvY2VydGlmaWNhdGlvbi9mY2MtMmM5ZjE0MmYtZDVmZS00YzE4LTliZjctNTAxMDdiZDgxNWI1L2phdmFzY3JpcHQtYWxnb3JpdGhtcy1hbmQtZGF0YS1zdHJ1Y3R1cmVzLXY4KQo+PiAvQm9yZGVyIFsgMCAwIDAgXSAvUmVjdCBbIDE1My4yMTEgMTEyLjggMjc2LjMzNCAxMjUuNCBdIC9TdWJ0eXBlIC9MaW5rIC9UeXBlIC9Bbm5vdAo+PgplbmRvYmoKMTkgMCBvYmoKPDwKL0Fubm90cyBbIDQgMCBSIDUgMCBSIDYgMCBSIDcgMCBSIDggMCBSIDkgMCBSIDEwIDAgUiAxMSAwIFIgMTIgMCBSIDEzIDAgUiAKICAxNCAwIFIgMTUgMCBSIDE2IDAgUiAxNyAwIFIgMTggMCBSIF0gL0NvbnRlbnRzIDIzIDAgUiAvTWVkaWFCb3ggWyAwIDAgNTk1IDg0MiBdIC9QYXJlbnQgMjIgMCBSIC9SZXNvdXJjZXMgPDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1hZ2VJIF0KPj4gL1JvdGF0ZSAwIAogIC9UcmFucyA8PAoKPj4gL1R5cGUgL1BhZ2UKPj4KZW5kb2JqCjIwIDAgb2JqCjw8Ci9QYWdlTW9kZSAvVXNlTm9uZSAvUGFnZXMgMjIgMCBSIC9UeXBlIC9DYXRhbG9nCj4+CmVuZG9iagoyMSAwIG9iago8PAovQXV0aG9yIChhbm9ueW1vdXMpIC9DcmVhdGlvbkRhdGUgKEQ6MjAyNjEyMTYxNTAzMzQrMDAnMDAnKSAvQ3JlYXRvciAoYW5vbnltb3VzKSAvS2V5d29yZHMgKCkgL01vZERhdGUgKEQ6MjAyNjEyMTYxNTAzMzQrMDAnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExhYiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAodW5zcGVjaWZpZWQpIC9UaXRsZSAoVmVlcmFtYWxsdSBWYW1zaSBLcmlzaG5hIHwgQ3liZXJzZWN1cml0eSkgL1RyYXBwZWQgL0ZhbHNlCj4+CmVuZG9iagoyMiAwIG9iago8PAovQ291bnQgMSAvS2lkcyBbIDE5IDAgUiBdIC9UeXBlIC9QYWdlcwo+PgplbmRvYmoKMjMgMCBvYmoKPDwKL0ZpbHRlciBbIC9BU0NJSTg1RGVjb2RlIC9GbGF0ZURlY29kZSBdIC9MZW5ndGggMjQ4NQo+PgpzdHJlYW0KR2F1MEU/JCMhZCZxLyowa2JoWTwvYE1adHJucVcyNjR0VWppRjotV21hZilYPkA7O2FiPydpTWJjZm9pXlc7J25fQTlVWSc0TjJvXSUqXVMrKStGNGlmQDdBJVRAbTIhVzdDVkpuW05UIkxFJT0rZGcsK1xHNVs0WEBNdXJpND1yckYpWDdVMlMtJ0NuIVJSTlFKRVg1QEA9UmEzP1Y/PUJaYi5uSFxSME07RGA5QmVecWZmPHIkSjtRZXM1LCxVSCNbXml0cjYjNTxfazMkV3AqaTRmaiQ+cWMzX3JxdSY1bTI5Zy9fQ2w7aSRxSUwyUUNsVlVSJydjYVRWSElPW3VKYWUiYzU4b2FXYTFTaS01KiNZJkFERlgoVjBHSSxGPkYzNyJvbyVqVEhtZXVkdEptQy1nJnFZIS1TLjpKJkZvIUchO0U3Tjo7RW0pczxZckopWC5FZTtzMXMrJFMwK2NsIiZqQVAsRXVDS2ZUcEBmTHIoWyJzR0NcN0wqL2RgSTRmPlM/XlYuXVw3LmI+VUxfT1tbREI5R1tobls3cykubmZeNlZiOlAuI20haDhJYCpcQkNpJGpaMHRKWypmIVxgXkhGW2ZrUG1SST4wIiUxU29tcmVAJFVCTF9VMVYsbSgrZiRZT3BiLUFMK2g/O0JmTWVlJUFMVkowLVA4S2JVPTQsKzlyX28hIjM0IWhLRztVNz0jZS1ZWlpnVlJBYXEjVTY5XlcqJmxvTUlkJy5RRTpTajtRclIqRS43XS8jTSFHSDtALnJwMVRFPzw0OU5FVkNNZGE5K01fRVlATEJbKCtkSjNfPU88R28kOzs9Pj1fZkslPjdsUydyNG9kaCxEISNGNk8+Okc1PlIxJ1xhZnRHOkBVSyxnLW9NY0pWNVJ0YkU0cC1UW0Fwb01QNVxrJktoQXA4ZkhWZHFNWlF0IVBvR0xMVT9VQioocz5RLlkzTjZJXkU8ZVM7OTVIWiNpU2dlQz4oVlcsbTdlX21SZERdKCYhdGo4ITZgMyNXbVhSUTM+cU9GckU2cXJKcEtDJ2pKNk1ZLV5CRC9kQyQ+WEpZY00uIk5sV3I9cGhBQSc5I2NuTmFpX0gyXT1kXnAuI1YvXTMwISJXVEpzMDQqW14pImcrWEtMWSkkYzcnPUByVF9GXGB0KT1lKkIoSiI8NkRTIj0tPClaO2woZVo0OW9tODc+NCooNm9GW18yK3A0NVhUc2ZCWV1kLUUlMGFgTmk2SEZHJHJKJSxjTS9jJ1t1LyRRLVRZXmRmaFxqO1BnMEdkZmU+VWYsX2heVlxIO3Uzb0UsX1xua0lxRiRxLFpCK2toVWpwNGQ3KylRKkNFKmAqZSRHaEdfWyswX3A/L2dmWGNsLVxDXFYyPlZUb0crTW1GMj8/Sk1JcShAUWdyZjwxXHRpZ0UsUXA8KjY9R3A5OEgvZ2ZHSj4jKTwoOypYMk8/T0kwcGQ3UXVuKl9bV1BSXUlAKDYyW0tEbVxdcVE0anA3YmYoNWFDWW5HZWxBK1NlWFxgIiokcGVaaEM5U24hIW1KX2ZzV1kmaCo3PCIpTUVpPzpjOCt1M0pEK3NOI1VPQ3QhJFJqYlI5O3JzJUYyYl8xJU4rVT1yT3QvRDM9SU5gODdVNWdwUkhlQl1FZCVuY2JAKStEUVYxQDdZK2h0W0RvN3JzY1xQYiUsa1BoO0ZCTVFvaDE2LTArUUtLQXEsZFVcJlQraFBDZ1FhJjA9RCw1P2hYcm1mJ0FxXW5bQzRnLy49blomTFhKP2ZdS1A1RTxnUm84azZZVT1JOXVCSjwlWCNTN1ZYRk0zIm5qJytJTyg/YzxjVkxeZmVccyxUJSokL0JGMGRGPkNXMjFtJm5raCc7aSNrQ1dHPC9qUzQkLFwlLWE/VSdwODhcKVg9KG1WNmQ6UFM6K2Q0M0ksZ0VTLS1qaVVYXDZWIlQ9QSooUTlpdSlvLlQ8TzdUJFNjJVVFWDhJKWFMb3BDZGhuWyxUNm9LX2s/PidOLG9JR2JSMElXTCcoJUdSJCxHUTpoXUpsI0tHNmklZkBHNk10Z0JTNGtHK3M8T1orSzFdJzVoN2ldb1tZWisrM1xnWzt1OlRnQjxfWVI8M050TkZlZF0rcXRDPWQkWlcpPm4ySydLcElBRyhKK1h1L1ZPZEMxNiMxN0NVNWV1W0RJM2hdMVxIPic5LW5WOVtpKzJdYzxiIjdyNzw/SXVfS05hdTU7K0w1OnEuZi1gKiwyUVkvLmRjQXJkVWZLTCRWW09uXVlHN3MsLUJlNlJNKVZrVUprZUwqYV9OPnJSQEVAXGpdK1cjQVxBYnM7Jyg7Q08lbEBHRUAlQWRJW1IuViNrM2Y0XGk9LnVUK1dJaG9WOyleTixeJVMqajslMGVEcFNMJi4nM1BoPkgrNWZucC1uTmMwWlQkQkZKLShcZ0Fnb0BAU1t0X0FpJl9VUCtOWUghRVxvMmJIUjduJU9qWGowWFspIkRvQDtlKlglUUpdOG1rcyNMJEM8Oz1NKnNPV0IkaEk0OlBgJlhtMyJUb1dpIjY7SUltXTZPTSE+W241KnA+Q2EqRC5YWUMqREg2IVsqOXIucixtXicpJ2kjTClRSkwocTxmK2xuQDhCIWhRQT00PjAoQmQ7N3NDI1hPWm84bDpTdVU5LDE/K3AjQFE4VS1YTGVzb2JlN1JETjlyQ0ZPbFg0JEVOT1xFND4tTkFcMlZaIzZJbEU3LFlqSmdmXSprVypbKWlNbSRqM0YzV0QsMCZQJS06Ny4+VkZmLz5bJmdEPkc+RD9LWT1dVzJCPDdmZyhUKGNNLS0rbyRgaUU0OXNHPE1xZDxmSypyNHJIUUIkOXJxOW9zNTNwOSI8dTFLY1JfMGZIMC5ANzI/SVUrXENQXW1tZ2JCKkVPVnAhYjsyNSM9YyZXMl1WOWs/bFkwaF87a2dKKGVnTUJJMkcuUzZTS1RXKltkI1g3cmA3M0QrMHRqJTFZMS1bPmZYQU5Ba2RiblhQcXRpJzMzL1drZXUnZyRWNEMxaSp1LD5qRWUlWWNXLURXNSYzJiNhJ28qaWo7NyIxaks6RFFbJUAublZFMnJSX0x1aklWYUhpJFxuMCxkWDcqVF1iNDs5JE0/XixXIm1hXV5cOUJNRDhTUXBtRjpnPCRLRlcmXTteL1ZrPFN0cFpNZTdyUmpWX0cmbGQ/I0deJDRhL2Q6TCEqbCRxKShbUUdESyQqQF5ERytgMmZDTz9WVFY+bSYvSF1AZ1tYWyU7R0cwViVydEQodGg8ZiJhMCE8JiFWLlo0UDJgaCdXcnJYWVJUUVV+PmVuZHN0cmVhbQplbmRvYmoKeHJlZgowIDI0CjAwMDAwMDAwMDAgNjU1MzUgZiAKMDAwMDAwMDA2MSAwMDAwMCBuIAowMDAwMDAwMTAyIDAwMDAwIG4gCjAwMDAwMDAyMDkgMDAwMDAgbiAKMDAwMDAwMDMyMSAwMDAwMCBuIAowMDAwMDAwNTAyIDAwMDAwIG4gCjAwMDAwMDA2ODEgMDAwMDAgbiAKMDAwMDAwMDg2OSAwMDAwMCBuIAowMDAwMDAxMDQyIDAwMDAwIG4gCjAwMDAwMDEyMjMgMDAwMDAgbiAKMDAwMDAwMTQwNCAwMDAwMCBuIAowMDAwMDAxNTk5IDAwMDAwIG4gCjAwMDAwMDE3OTMgMDAwMDAgbiAKMDAwMDAwMTk4NCAwMDAwMCBuIAowMDAwMDAyMTc1IDAwMDAwIG4gCjAwMDAwMDIzOTUgMDAwMDAgbiAKMDAwMDAwMjU4OSAwMDAwMCBuIAowMDAwMDAyODI2IDAwMDAwIG4gCjAwMDAwMDMxMzUgMDAwMDAgbiAKMDAwMDAwMzQwOCAwMDAwMCBuIAowMDAwMDAzNzE4IDAwMDAwIG4gCjAwMDAwMDM3ODggMDAwMDAgbiAKMDAwMDAwNDA4MiAwMDAwMCBuIAowMDAwMDA0MTQzIDAwMDAwIG4gCnRyYWlsZXIKPDwKL0lEIApbPDNjOGQ2MzY5MWM0NmE0NDBmNzFkYTc2OTdhMzM4Mzk5PjwzYzhkNjM2OTFjNDZhNDQwZjcxZGE3Njk3YTMzODM5OT5dCiUgUmVwb3J0TGFiIGdlbmVyYXRlZCBQREYgZG9jdW1lbnQgLS0gZGlnZXN0IChvcGVuc291cmNlKQoKL0luZm8gMjEgMCBSCi9Sb290IDIwIDAgUgovU2l6ZSAyNAo+PgpzdGFydHhyZWYKNjcyMAolJUVPRgo=" download="Vamsi_Krishna_Resume.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Résumé</a><button id="menu" aria-label="Menu" aria-expanded="false">☰</button></header>
+<main>
+<section class="hero"><div class="intro"><div class="tag">Open to opportunities</div>
+<h1>Vamsi<br>Krishna<span>.</span></h1>
+<p>I build tools to investigate endpoint activity and write detections for suspicious behavior.</p>
+<div class="cta"><a class="btn primary" href="#projects">View projects</a>
+<div class="social"><a aria-label="GitHub" href="https://github.com/VamsiKrishna1711"><svg viewBox="0 0 24 24"><use href="#git"/></svg></a>
+<a aria-label="LinkedIn" href="https://www.linkedin.com/in/veeramalluvamsi/"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 1h18q2 0 2 2v18q0 2-2 2H3q-2 0-2-2V3q0-2 2-2M5 9v10h3V9zm1.5-5a1.7 1.7 0 1 0 .01 3.4A1.7 1.7 0 0 0 6.5 4M10 9v10h3v-5q0-2.5 1.8-2.5t1.7 2.5v5H20v-6q0-4.4-4-4.4-2 0-3 1.6V9z" fill-rule="evenodd"/></svg></a>
+<a aria-label="Email" href="mailto:veeramalluvamsi12345@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1.5" y="4" width="21" height="16" rx="3"/><path d="m2 6 10 7 10-7"/></svg></a></div></div></div>
+<div class="art"><div class="cross"><i>+</i><i>+</i><i>+</i><i>+</i></div><canvas tabindex="0" aria-label="Blue particle knot. Drag or use arrow keys to rotate."></canvas><div class="control"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><ellipse cx="12" cy="12" rx="11" ry="5" transform="rotate(-30 12 12)"/><ellipse cx="12" cy="12" rx="11" ry="5" transform="rotate(60 12 12)"/></svg>Drag to rotate<button id="motion" aria-label="Pause rotation">Ⅱ</button></div></div></section>
+<section id="projects"><div class="head"><h2>Selected projects<span>.</span></h2><a class="links" href="https://github.com/VamsiKrishna1711?tab=repositories"><svg viewBox="0 0 24 24"><use href="#git"/></svg>All repositories</a></div><div class="grid"></div><details><summary>More projects</summary><div id="more"></div></details></section>
+<section class="split" id="about"><h2>About me<span>.</span></h2><div>
+<article><h3>Veeramallu Vamsi Krishna</h3><p>I’m a final-year computer science student in Hyderabad. I like working backwards from an alert. Which process opened the connection? What started it? What evidence would I need before calling it suspicious?</p><p>I’m looking for internships and junior roles in endpoint security, detection engineering and security operations.</p></article>
+<article><div class="mono">MAY – JUL 2026</div><h3>Software Engineer Intern</h3><p>At Zaravya Technologies, I tested sign-in and form handling across HR Suite, Loyalty and ChefDesk. I used Postman and Chrome DevTools to reproduce bugs, inspect API responses and verify fixes.</p></article>
+<article><div class="mono">EXPECTED MAY 2027</div><h3>B.Tech. in Computer Science and Engineering</h3><p>DRK Institute of Science &amp; Technology, Hyderabad · 7.5/10 CGPA</p></article>
+<article><h3>Tools I use</h3><p>Sysmon, Splunk, Wazuh, Suricata, ELK and Wireshark for investigations. Python, JavaScript, SQL and Git for building tools on Linux and Windows.</p></article>
+</div></section>
+<section class="split" id="credentials"><h2>Credentials<span>.</span></h2><div id="certs"></div></section>
 </main>
-<footer class="border-t border-outline-variant px-4 py-6 text-center text-xs text-on-surface-variant">
-<span class="text-primary">/dev/vamsi_krishna</span> · Security Operations &amp; Cybersecurity</footer>
-<script>const b=document.getElementById('menu'),n=document.getElementById('links');b.addEventListener('click',()=>{const o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',String(!o));n.classList.toggle('hidden')});n.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{if(innerWidth<768){n.classList.add('hidden');b.setAttribute('aria-expanded','false')}}));</script>
-</body>
-</html>
+<footer id="contact"><h2>Get in touch<span>.</span></h2><div class="row"><a href="mailto:veeramalluvamsi12345@gmail.com">veeramalluvamsi12345@gmail.com</a><div class="social"><a href="https://github.com/VamsiKrishna1711">GitHub</a><a href="https://www.linkedin.com/in/veeramalluvamsi/">LinkedIn</a><a href="https://tryhackme.com/p/VAMS1">TryHackMe</a></div></div></footer>
+<dialog aria-labelledby="title"><div class="row"><h3 id="title"></h3><button aria-label="Close">×</button></div><p></p><div class="mono"></div><a class="btn primary">View on GitHub</a></dialog>
+<script>
+const $=s=>document.querySelector(s),base='https://github.com/VamsiKrishna1711/'
+$('#menu').onclick=()=>$('#menu').setAttribute('aria-expanded',$('nav').classList.toggle('open'))
+$('nav').onclick=()=>{$('nav').classList.remove('open');$('#menu').setAttribute('aria-expanded','false')}
+const projects=[
+['ARGUS Live','ARGUS','Trace a network connection back to the process that opened it.','I built a local endpoint monitor that puts process activity, TCP connections and Sysmon records on one timeline. An analyst can check file changes, add notes to a case and export the evidence as JSON.','Python · psutil · SQLite · JavaScript'],
+['Ghost Access','ghost-access-review','Review access grants with evidence from the current case and past decisions.','This hackathon prototype helps a reviewer decide whether someone still needs access. It separates facts about the current grant from earlier decisions retrieved with Hindsight. The reviewer makes the call. The prototype never changes permissions.','TypeScript · Hindsight · Identity governance'],
+['Purple Team Labs','Purple-Team-Labs','Follow a lab event from the first log entry to a documented finding.','I compared controlled web and network activity with Suricata alerts and SIEM records. My notes show which fields support each finding and how the behavior maps to MITRE ATT&CK. This collection is part of my ongoing CPTA V2 training.','Suricata · ELK · Wazuh · MITRE ATT&CK'],
+['Sysmon Triage','sysmon-triage','A Python CLI for reconstructing process trees and matching Sysmon process starts to network events.'],
+['Splunk SIEM Home Lab','siem-home-lab','Windows process and authentication dashboards built from a virtual Active Directory environment.'],
+['DRK Student Portal','DRK-STUDENT-PORTAL','A JavaScript web project for student services and academic results.']]
+function artwork(i){
+ const repeat=(n,f)=>Array.from({length:n},(_,j)=>f(j)).join('')
+ let body=[
+ repeat(38,j=>`<ellipse rx="${33+j*5}" ry="${29+j*1.54}" transform="rotate(${j*2.6-50})" stroke-opacity="${1-j*.018}"/>`)+'<circle r="24" fill="white"/><circle r="12" fill="#2144fb"/>',
+ repeat(34,j=>`<rect width="148" height="148" x="-74" y="-74" rx="23" transform="translate(${j*3-49} ${32-j*2}) rotate(${45+j*.7})" fill="#101622" stroke-opacity="${.24+j*.022}"/>`)+'<path fill="white" stroke="none" d="M36 -38a17 17 0 1 1 24 0l6 26H30z" transform="translate(0 9)"/>',
+ repeat(30,j=>`<path d="M-125 0 0 -64 125 0 0 64Z" transform="translate(0 ${58-4*j})" fill="#7945ef" stroke-opacity=".68"/>`)+'<path d="M-80 -58 0 -99 80 -58 0 -17Z M-38 -58 0 -78 38 -58 0 -38Z"/>'
+ ][i]
+ return `<div class="cover"><svg viewBox="0 0 400 230" aria-hidden="true"><rect width="400" height="230" fill="${['#2144fb','#101622','#7740ed'][i]}"/><defs><pattern id="p${i}" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r=".8" fill="white" opacity=".35"/></pattern></defs><rect width="400" height="230" fill="url(#p${i})"/><g transform="translate(200 115)" stroke="white" fill="none">${body}</g></svg></div>`
+}
+const modal=$('dialog')
+modal.querySelector('button').onclick=()=>modal.close()
+modal.onclick=e=>{if(e.target===modal&&e.target.getBoundingClientRect().top>e.clientY)modal.close()}
+projects.forEach(([name,path,short,story,stack],i)=>{
+ if(i>2){$('#more').insertAdjacentHTML('beforeend',`<a class="row" href="${base+path}"><strong>${name}</strong><p>${short}</p></a>`);return}
+ const b=document.createElement('button');b.className='card';b.innerHTML=artwork(i)+`<div class="row"><h3>${name}</h3><span class="plus">+</span></div><p>${short}</p>`
+ b.onclick=()=>{$('#title').textContent=name;$('dialog p').textContent=story;$('dialog .mono').textContent=stack;$('dialog a').href=base+path;modal.showModal()}
+ $('.grid').append(b)
+})
+const urls=["https://labs.cyberwarfare.live/credential/achievement/6b16617eb39f1c4013a92da1","https://tryhackme.com/certificate/THM-U11BGYJ1K5","https://www.theforage.com/completion-certificates/ifobHAoMjQs9s6bKS/gmf3ypEXBj2wvfQWC_ifobHAoMjQs9s6bKS_697e132f167b81f6ee251d73_1769876678966_completion_certificate.pdf","https://www.coursera.org/account/accomplishments/professional-cert/certificate/M94JGEGG3RGP","https://www.credly.com/badges/72740554-c809-4ecc-b85b-5ec92994f227/linked_in_profile","https://www.coursera.org/account/accomplishments/records/8XRNLFDQ0KQQ","https://www.coursera.org/account/accomplishments/records/1OZ65PJU8GX0","https://www.coursera.org/account/accomplishments/records/PMGEFE4CGDF9","https://www.coursera.org/account/accomplishments/records/QLDLJRJPMV7Q","https://www.coursera.org/account/accomplishments/records/MD7TVJJKDIHD","https://www.freecodecamp.org/certification/fcc-2c9f142f-d5fe-4c18-9bf7-50107bd815b5/javascript-algorithms-and-data-structures-v8"]
+const titles=['Cloud Security Fundamentals','SOC Level 1','Tata Cybersecurity Analyst Job Simulation','Google Cybersecurity Professional Certificate','Google Cybersecurity digital badge','Accelerate Your Job Search with AI','Put It to Work: Prepare for Cybersecurity Jobs','Automate Cybersecurity Tasks with Python','Sound the Alarm: Detection and Response','Assets, Threats, and Vulnerabilities','JavaScript Algorithms and Data Structures']
+function credential(i){let issuer=['CyberWarFare Labs · Dec 2026','TryHackMe · Sep 2026','Forage · Jan 2026','Coursera · Jan 2026','Credly · Jan 2026'][i]||(i===10?'freeCodeCamp':i===9?'Google · Dec 2025':'Google · Jan 2026')
+return `<a class="credential" href="${urls[i]}"><span>${titles[i]}<small>${issuer}</small></span><b>View</b></a>`}
+$('#certs').innerHTML=[0,1,3,2,10].map(credential).join('')+'<details><summary>Google badge and individual courses</summary>'+[4,8,7,9,6,5].map(credential).join('')+'</details><p>Currently working through CPTA V2 at CyberWarFare Labs.</p>'
+document.querySelectorAll('a[href^="https:"]').forEach(a=>{a.target='_blank';a.rel='noopener noreferrer'})
+</script><script>
+(()=>{
+const c=document.querySelector('canvas'),toggle=document.querySelector('#motion'),{sin,cos,PI}=Math
+const gl=c.getContext('webgl',{alpha:true,antialias:true}),ctx=gl?null:c.getContext('2d')
+let data=[],seed=145
+const rand=()=>((seed=seed*16807%2147483647)/2147483647)
+const line=t=>[sin(t)+2*sin(2*t),cos(t)-2*cos(2*t),-1.22*sin(3*t)]
+const normalize=a=>a.map(x=>x/Math.hypot(...a))
+const cross=([a,b,c],[x,y,z])=>[b*z-c*y,c*x-a*z,a*y-b*x]
+const N=gl?1050:520,M=gl?92:56
+for(let i=0;i<N;i++){
+ const t=2*PI*i/N,o=line(t),tangent=normalize(line(t+.001).map((x,j)=>x-o[j])),u=normalize(cross(tangent,[0,0,1])),v=cross(tangent,u)
+ for(let k=0;k<M+10;k++){
+ const a=k*2*PI/M+t*2+sin(t*3)*.3, r=.73+.035*cos(8*a+t*3)+(k>=M?rand()**3*.62:0)
+ const n=u.map((x,j)=>x*cos(a)+v[j]*sin(a))
+ data.push(...o.map((x,j)=>x+n[j]*r),...n,k>=M?.3+rand()*.45:.8+rand()*.4)
+ }}
+let x=.13,y=-.24,z=-.32,w,h,d,prog
+if(gl){
+ prog=gl.createProgram()
+ function shader(type,src){const s=gl.createShader(type);gl.shaderSource(s,src);gl.compileShader(s);if(!gl.getShaderParameter(s,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(s));gl.attachShader(prog,s)}
+ shader(gl.VERTEX_SHADER,`attribute vec3 p,n;attribute float size;uniform vec3 rot;uniform vec2 scale;uniform float dotSize;varying vec3 col;
+ mat2 turn(float a){return mat2(cos(a),sin(a),-sin(a),cos(a));}
+ vec3 spin(vec3 v){v.yz=turn(rot.x)*v.yz;v.xz=turn(rot.y)*v.xz;v.xy=turn(rot.z)*v.xy;return v;}
+ void main(){vec3 q=spin(p);vec3 normal=spin(n);float near=1.+q.z*.037;
+ gl_Position=vec4((q.xy+vec2(0.,.29))*scale*near,-q.z*.13,1.);
+ gl_PointSize=dotSize*size*near;
+ float l=clamp(.46+.33*dot(normal,vec3(-.55,.85,.36))+.125*q.z,0.,1.);
+ col=mix(vec3(.003,.035,.42),vec3(.13,.32,1.),smoothstep(.0,.68,l));
+ col=mix(col,vec3(.56,.78,1.),smoothstep(.65,1.,l));if(size<.8)col=mix(col,vec3(.61,.73,1.),.45);}`)
+ shader(gl.FRAGMENT_SHADER,`precision mediump float;varying vec3 col;void main(){float r=length(gl_PointCoord-.5);if(r>.5)discard;gl_FragColor=vec4(col,1.-smoothstep(.34,.51,r));}`)
+ gl.linkProgram(prog);gl.useProgram(prog);gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Float32Array(data),gl.STATIC_DRAW)
+ for(const [name,offset] of [['p',0],['n',12],['size',24]]){let loc=gl.getAttribLocation(prog,name);gl.enableVertexAttribArray(loc);gl.vertexAttribPointer(loc,offset===24?1:3,gl.FLOAT,false,28,offset)}
+ gl.enable(gl.DEPTH_TEST);gl.enable(gl.BLEND);gl.blendFuncSeparate(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA,gl.ONE,gl.ONE_MINUS_SRC_ALPHA)
+}
+const loc=s=>gl.getUniformLocation(prog,s)
+function draw(){
+ const m=Math.min(w,h*1.04)
+ if(gl){gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);gl.uniform3f(loc('rot'),x,y,z);gl.uniform2f(loc('scale'),m/w*.238,m/h*.238);gl.uniform1f(loc('dotSize'),Math.max(1.55*d,m*.0046));gl.drawArrays(gl.POINTS,0,data.length/7);return}
+ ctx.clearRect(0,0,w,h)
+ const cx=cos(x),sx=sin(x),cy=cos(y),sy=sin(y),cz=cos(z),sz=sin(z)
+ for(let i=0;i<data.length;i+=7){
+ let a=data[i],b=data[i+1],e=data[i+2],B=b*cx-e*sx,E=b*sx+e*cx,A=a*cy-E*sy,Z=a*sy+E*cy,S=.1225*m*(1+Z*.037)
+ ctx.fillStyle=Z>1?'#183cff':Z>0?'#214ffe':Z>-1?'#172fbc':'#122480'
+ ctx.fillRect(w/2+(A*cz-B*sz)*S,h/2-(A*sz+B*cz+.29)*S,m*.004*data[i+6],m*.004*data[i+6])
+ }}
+new ResizeObserver(()=>{d=Math.min(devicePixelRatio||1,2);w=c.width=c.clientWidth*d;h=c.height=c.clientHeight*d;if(gl)gl.viewport(0,0,w,h);draw()}).observe(c)
+let drag=null,last=0,playing=!matchMedia('(prefers-reduced-motion:reduce)').matches,visible=true,frame,phase=0
+function tick(time){if(playing&&visible){frame=requestAnimationFrame(tick);if(!drag&&time-last>(gl?31:48)){let dt=Math.min(60,time-last);last=time;phase+=dt*.00045;y+=.00013*dt*cos(phase);x+=.00009*dt*sin(phase*2);z+=.000055*dt;draw()}}}
+function sync(){cancelAnimationFrame(frame);toggle.innerHTML='<svg viewBox="0 0 20 20" fill="currentColor"><path d="'+(playing?'M5 4h3v12H5zM12 4h3v12h-3z':'M6 3l11 7-11 7z')+'"/></svg>' ;toggle.setAttribute('aria-label',playing?'Pause rotation':'Play rotation');if(visible&&playing)frame=requestAnimationFrame(tick)}
+new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;sync()}).observe(c)
+toggle.onclick=()=>{playing=!playing;sync()};sync()
+c.onpointerdown=e=>{c.setPointerCapture(e.pointerId);drag=e}
+c.onpointermove=e=>{if(drag){y-=(e.clientX-drag.clientX)*.009;x-=(e.clientY-drag.clientY)*.009;drag=e;draw()}}
+c.onlostpointercapture=()=>drag=null
+c.onkeydown=e=>{if(e.key.startsWith('Arrow')){e.preventDefault();x+=.14*((e.key==='ArrowUp')-(e.key==='ArrowDown'));y+=.14*((e.key==='ArrowLeft')-(e.key==='ArrowRight'));draw()}}
+})()
+</script></body></html>
+
